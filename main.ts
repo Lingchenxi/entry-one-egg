@@ -13,8 +13,8 @@
 // Revision pass beta: yolk break moment locked firmly in.
 // Author note one: final line chosen for round two here.
 // Author note two: length rechecked under the cap twice.
-// Edit alpha this session: compressed winner confirmed final.
-// Edit beta this session: final line ready to ship now.
+// Edit alpha this session: compressed winner confirmed, lace kept.
+// Edit beta this session: final line checked and ready to ship.
 import { mkdirSync, writeFileSync } from "node:fs";
 const line =
   "Fry one egg in chili crisp until the edges lace and crackle, land it on hot rice with soy and scallion, break the yolk: five minutes, one pan, seriously upgraded.";
